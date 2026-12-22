@@ -38,7 +38,7 @@ The code is private, but I'm happy to talk through how it works.
 
 ## Skills
 
-| | |
+| Area | What I use |
 |---|---|
 | **Languages** | Java, PHP, SQL, JavaScript |
 | **Java** | Spring&nbsp;Boot, Spring&nbsp;Security, JPA, Hibernate |
