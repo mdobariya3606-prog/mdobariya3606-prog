@@ -36,6 +36,28 @@ The code is private, but I'm happy to talk through how it works.
 
 **A WooCommerce import plugin.** It turns spreadsheets and Google Drive folders into products, works in batches, retries what fails, and can roll back a bad import.
 
+## Skills
+
+| | |
+|---|---|
+| **Languages** | Java, PHP, SQL, JavaScript |
+| **Java** | Spring&nbsp;Boot, Spring&nbsp;Security, JPA, Hibernate |
+| **PHP** | Laravel, Eloquent, Blade, Sanctum, core PHP |
+| **eCommerce** | WordPress, WooCommerce, custom plugins, Elementor, ACF |
+| **APIs and data** | REST APIs, JWT, third-party integrations, MySQL, database design, query optimization |
+| **Backend** | Transactions, locking, multithreading, caching, batch processing, scheduled jobs |
+| **Hosting and tools** | Docker, Plesk, Cloudflare, Git, Composer, Maven, Postman |
+
+## What I'm interested in
+
+- **Data that stays correct** when many people change it at once: transactions, locking and concurrency.
+- **Systems that grow well:** system design, caching, microservices and distributed systems.
+- **Connecting things:** supplier APIs, eCommerce integrations, and automation that replaces manual work.
+- **Keeping accounts and data safe:** authentication and application security.
+- **Clean design:** design patterns, and code the next person can follow.
+
+I also practise data structures and algorithms on [LeetCode](https://leetcode.com/u/meet_5181/).
+
 ## More to explore
 
 | Project | What it does | Built with |
