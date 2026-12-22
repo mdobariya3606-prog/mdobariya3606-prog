@@ -21,6 +21,17 @@ Deposits and transfers that stay correct under load, using row locks taken in a 
 **[Campaign Lifecycle Management](https://github.com/mdobariya3606-prog/campaign-lifecycle-management-system)** (Java, Spring Boot)<br>
 Schedules sales, combines overlapping discounts, and restores the exact original price afterwards.
 
+## More projects
+
+| Project | Built with | What it does |
+|---|---|---|
+| [Academic Management Portal](https://github.com/mdobariya3606-prog/academic-management-portal) | Laravel | Students, teachers, courses and daily attendance, with separate admin and teacher access |
+| [Order and Notification System](https://github.com/mdobariya3606-prog/multi-channel-notification-system) | Spring Boot | Orders with stock and payment steps, and notifications sent only once an order is saved |
+| [Shortlink Service](https://github.com/mdobariya3606-prog/shortlink-service) | Spring Boot | Short links with expiry dates and click counts |
+| [JWT Authentication](https://github.com/mdobariya3606-prog/jwt-authentication) | Spring Boot | Registration, sign-in and token-protected endpoints |
+| [Quiz App Backend](https://github.com/mdobariya3606-prog/quiz-app-backend) | Spring Boot | A quiz API that scores on the server and never sends answers to players |
+| [Task Management](https://github.com/mdobariya3606-prog/task-management-system) | Spring Boot | A REST API for each user's tasks |
+
 ## Professional work
 
 The code for these isn't public.
