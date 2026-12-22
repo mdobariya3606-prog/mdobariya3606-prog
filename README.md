@@ -1,44 +1,53 @@
-# Meet Dobariya
+<img src="assets/banner.svg" alt="Meet Dobariya, backend developer working in PHP and Java, Surat, India. A grid of 298 squares, each standing for 1,000 products in a store I worked on." width="100%">
 
-Backend developer in Surat, India. I build web applications and integrations with **PHP (Laravel, WordPress/WooCommerce)** and **Java (Spring Boot)**.
+I work on the parts of software where *almost* right isn't good enough: money, stock, prices and private files.
 
-[LinkedIn](https://www.linkedin.com/in/meet-dobariya-gj05/) | [LeetCode](https://leetcode.com/u/meet_5181/) | [Email](mailto:mdobariya568@gmail.com)
+**[Email me](mailto:mdobariya568@gmail.com)** or find me on [LinkedIn](https://www.linkedin.com/in/meet-dobariya-gj05/) and [LeetCode](https://leetcode.com/u/meet_5181/).
 
-## Selected projects
+## Four questions my projects answer
 
-**[DocVault](https://github.com/mdobariya3606-prog/doc-vault)** (PHP, MySQL, Docker)<br>
-Private document sharing with folders, per-person access levels and an admin area. Every file request passes one access check, and the tests try to break in on each push.
+### What if two people send each other money at the same moment?
 
-**[CraveSupply](https://github.com/mdobariya3606-prog/crave-supply)** (Laravel, MySQL, Redis)<br>
-A business ordering site with stock control, order tracking, PDF bills and an admin dashboard. Checkout locks stock so simultaneous orders can't oversell.
+Lock both accounts carelessly and each transfer waits for the other forever. [Banking Services](https://github.com/mdobariya3606-prog/banking-services-system) always locks the lower account number first, and a test runs 40 opposing transfers in parallel to prove it.<br>
+<sub>Java, Spring Boot, JPA, MySQL</sub>
 
-**[Asset Tracker](https://github.com/mdobariya3606-prog/asset-tracker)** (PHP, MySQL)<br>
-Company equipment requests and approvals with four roles, exports, an audit log and a JSON API.
+### What if two customers buy the last item?
 
-**[Banking Services](https://github.com/mdobariya3606-prog/banking-services-system)** (Java, Spring Boot)<br>
-Deposits and transfers that stay correct under load, using row locks taken in a fixed order to avoid deadlocks.
+[CraveSupply](https://github.com/mdobariya3606-prog/crave-supply) locks the products at checkout, checks the stock again, then saves the order and reduces stock in one transaction. Cancelling an order returns its stock exactly once.<br>
+<sub>PHP, Laravel, MySQL</sub>
 
-**[Campaign Lifecycle Management](https://github.com/mdobariya3606-prog/campaign-lifecycle-management-system)** (Java, Spring Boot)<br>
-Schedules sales, combines overlapping discounts, and restores the exact original price afterwards.
+### What if the server is down when a sale should end?
 
-## More projects
+[Campaign Lifecycle Management](https://github.com/mdobariya3606-prog/campaign-lifecycle-management-system) catches up as soon as it restarts. Prices are always worked out from an untouched base price, so they never drift, even when sales overlap.<br>
+<sub>Java, Spring Boot, MySQL</sub>
 
-| Project | Built with | What it does |
+### Who is allowed to open this file?
+
+[DocVault](https://github.com/mdobariya3606-prog/doc-vault) is private document sharing with no public links. Every request for a file passes through one permission check, and automated tests try to open other people's files.<br>
+<sub>PHP, MySQL, Docker</sub>
+
+<a href="https://github.com/mdobariya3606-prog/doc-vault"><img src="assets/docvault.png" alt="DocVault's My files page, with folders and a list of documents" width="100%"></a>
+
+## Client work
+
+The code is private, but I'm happy to talk through how it works.
+
+**An online store with about 298,000 products.** I worked on the integrations that bring in products from several suppliers, the pricing rules and margins for each one, and bulk updates across the catalogue.
+
+**A WooCommerce import plugin.** It turns spreadsheets and Google Drive folders into products, works in batches, retries what fails, and can roll back a bad import.
+
+## More to explore
+
+| Project | What it does | Built with |
 |---|---|---|
-| [Academic Management Portal](https://github.com/mdobariya3606-prog/academic-management-portal) | Laravel | Students, teachers, courses and daily attendance, with separate admin and teacher access |
-| [Order and Notification System](https://github.com/mdobariya3606-prog/multi-channel-notification-system) | Spring Boot | Orders with stock and payment steps, and notifications sent only once an order is saved |
-| [Shortlink Service](https://github.com/mdobariya3606-prog/shortlink-service) | Spring Boot | Short links with expiry dates and click counts |
-| [JWT Authentication](https://github.com/mdobariya3606-prog/jwt-authentication) | Spring Boot | Registration, sign-in and token-protected endpoints |
-| [Quiz App Backend](https://github.com/mdobariya3606-prog/quiz-app-backend) | Spring Boot | A quiz API that scores on the server and keeps answers out of the questions it sends |
-| [Task Management](https://github.com/mdobariya3606-prog/task-management-system) | Spring Boot | A REST API for each user's tasks |
+| [Asset Tracker](https://github.com/mdobariya3606-prog/asset-tracker) | Equipment requests and approvals, with four roles and an audit log | PHP,&nbsp;MySQL |
+| [Academic Management Portal](https://github.com/mdobariya3606-prog/academic-management-portal) | Students, teachers, courses and daily attendance | Laravel |
+| [Order Notification System](https://github.com/mdobariya3606-prog/multi-channel-notification-system) | Takes orders, manages stock, and sends WhatsApp, SMS and email updates | Spring&nbsp;Boot |
+| [Shortlink Service](https://github.com/mdobariya3606-prog/shortlink-service) | Short links that expire and count clicks | Spring&nbsp;Boot |
+| [Quiz App Backend](https://github.com/mdobariya3606-prog/quiz-app-backend) | Quizzes scored on the server, so players can't peek at answers | Spring&nbsp;Boot |
+| [JWT Authentication](https://github.com/mdobariya3606-prog/jwt-authentication) | Registration, sign-in and token-protected endpoints | Spring&nbsp;Boot |
+| [Task Management](https://github.com/mdobariya3606-prog/task-management-system) | A REST API for each user's tasks | Spring&nbsp;Boot |
 
-## Professional work
+## Let's talk
 
-The code for these isn't public.
-
-- **Multi-supplier WooCommerce store, about 298,000 products.** Supplier API integrations (BigBuy, Nova Engel, Megasur, Vinopremier), pricing rules and catalogue sync.
-- **WooCommerce import plugin.** Syncs products from spreadsheets and Google Drive, with batching, retries, backup and rollback.
-
-## Tools I use
-
-PHP, Laravel, WordPress, WooCommerce, Java, Spring Boot, JPA/Hibernate, MySQL, REST APIs, Docker, Git
+Have an integration that keeps breaking, a catalogue that's outgrown its import script, or a backend role to fill? Write to **[mdobariya568@gmail.com](mailto:mdobariya568@gmail.com)**.
