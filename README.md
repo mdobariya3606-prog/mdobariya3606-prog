@@ -29,7 +29,7 @@ Schedules sales, combines overlapping discounts, and restores the exact original
 | [Order and Notification System](https://github.com/mdobariya3606-prog/multi-channel-notification-system) | Spring Boot | Orders with stock and payment steps, and notifications sent only once an order is saved |
 | [Shortlink Service](https://github.com/mdobariya3606-prog/shortlink-service) | Spring Boot | Short links with expiry dates and click counts |
 | [JWT Authentication](https://github.com/mdobariya3606-prog/jwt-authentication) | Spring Boot | Registration, sign-in and token-protected endpoints |
-| [Quiz App Backend](https://github.com/mdobariya3606-prog/quiz-app-backend) | Spring Boot | A quiz API that scores on the server and never sends answers to players |
+| [Quiz App Backend](https://github.com/mdobariya3606-prog/quiz-app-backend) | Spring Boot | A quiz API that scores on the server and keeps answers out of the questions it sends |
 | [Task Management](https://github.com/mdobariya3606-prog/task-management-system) | Spring Boot | A REST API for each user's tasks |
 
 ## Professional work
